@@ -8,11 +8,11 @@
 
 ## 🌍 Available Languages
 
-| Language      | Folder    | Prompting Guide | Agent Instructions | Use Cases |
-|---------------|-----------|------------------|----------------------|-----------|
-| 🇧🇷 Portuguese | [`pt-br`](./pt-br) | [`Guia`](./pt-br/advanced-prompting-guide.md) | [`Agente`](./pt-br/agent-instructions.md) | [`Exemplos`](./pt-br/examples/) |
-| 🇺🇸 English    | [`en-us`](./en-us) | [`Guide`](./en-us/advanced-prompting-guide.md) | [`Agent`](./en-us/agent-instructions.md) | [`Examples`](./en-us/examples/) |
-| 🇦🇷 Spanish    | [`es-ar`](./es-ar) | [`Guía`](./es-ar/advanced-prompting-guide.md) | [`Agente`](./es-ar/agent-instructions.md) | [`Ejemplos`](./es-ar/examples/) |
+| Language      | Folder             | Prompting Guide                                | Agent Instructions                        | Use Cases                       |
+| ------------- | ------------------ | ---------------------------------------------- | ----------------------------------------- | ------------------------------- |
+| 🇧🇷 Portuguese | [`pt-br`](./pt-br) | [`Guia`](./pt-br/advanced-prompting-guide.md)  | [`Agente`](./pt-br/agent-instructions.md) | [`Exemplos`](./pt-br/examples/) |
+| 🇺🇸 English    | [`en-us`](./en-us) | [`Guide`](./en-us/advanced-prompting-guide.md) | [`Agent`](./en-us/agent-instructions.md)  | [`Examples`](./en-us/examples/) |
+| 🇦🇷 Spanish    | [`es-ar`](./es-ar) | [`Guía`](./es-ar/advanced-prompting-guide.md)  | [`Agente`](./es-ar/agent-instructions.md) | [`Ejemplos`](./es-ar/examples/) |
 
 ---
 
@@ -57,7 +57,7 @@ Some of the techniques covered:
 - 📉 Uncertainty Quantification
 - 🪞 Reflexive Prompting
 - 🔐 Prompt Injection Awareness  
-...and 6 more. Explore all [in the guides above](#available-languages).
+  ...and 6 more. Explore all [in the guides above](#available-languages).
 
 ---
 
@@ -78,7 +78,7 @@ This resource is designed for:
 Distributed under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license.
 
 > If you use or adapt this project, please **credit the original repository**:  
-> [`github.com/xndvaz/advanced-ai-prompting-techniques`](https://github.com/xndvaz/advanced-ai-prompting-techniques)
+> [`github.com/vazsrvbr/advanced-ai-prompting-techniques`](https://github.com/vazsrvbr/advanced-ai-prompting-techniques)
 
 ---
 
@@ -103,6 +103,7 @@ Você pode contribuir com:
 - Sugestões para melhoria dos prompts e estruturas
 
 Para contribuir:
+
 1. Faça um fork do repositório
 2. Crie um branch com sua melhoria
 3. Envie um Pull Request 🚀
@@ -118,6 +119,7 @@ Podés ayudar:
 - Proponiendo mejoras en los prompts o estructuras
 
 Para contribuir:
+
 1. Hacé un fork del repositorio
 2. Creá un branch con tu mejora
 3. Abrí un Pull Request 🙌
